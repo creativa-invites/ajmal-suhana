@@ -230,7 +230,7 @@ section:not(.card)>h2:after{content:"✦";display:block;font:14px serif;color:va
  <p>Our special day is hiding inside</p>
  <div class="heart">
   <svg viewBox="0 0 280 250" aria-hidden="true"><path id="hp" d="M140 240C60 185 8 135 8 78C8 36 40 10 76 10C106 10 128 28 140 52C152 28 174 10 204 10C240 10 272 36 272 78C272 135 220 185 140 240Z" fill="#efe4d3" stroke="#b8914f" stroke-width="5"/></svg>
-  <div class="when"><span class="caps">Saturday</span><b>19</b>December 2026<br>10:00 AM</div>
+  <div class="when"><span class="caps">Saturday</span><b>19</b>December 2026<br>10:30 AM</div>
   <canvas width="560" height="500" aria-label="Scratch to reveal the date"></canvas>
  </div>
  <button class="link" id="show">Reveal without scratching</button>
@@ -244,9 +244,9 @@ section:not(.card)>h2:after{content:"✦";display:block;font:14px serif;color:va
  <svg class="pin" width="46" height="58" viewBox="0 0 46 58" aria-hidden="true"><path d="M23 2C11 2 2 11 2 23c0 15 21 33 21 33s21-18 21-33C44 11 35 2 23 2Z" fill="#5c1523"/><circle cx="23" cy="22" r="8" fill="#f0d9a0"/></svg>
  <p style="font-size:25px"><strong>Palm Convention Center</strong></p><p>Pulamathole</p>
  <div class="rule">✦</div>
- <p class="caps">Saturday, 19 December 2026<br>10:00 AM</p>
+ <p class="caps">Saturday, 19 December 2026<br>10:30 AM</p>
  <a class="btn" href="https://maps.app.goo.gl/aXCofsDS1cNfNrGq5" target="_blank" rel="noopener">Get directions</a>
- <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ajmal%20%26%20Suhana%20Jasmin%20Nikah&amp;dates=20261219T043000Z/20261219T073000Z&amp;location=Palm%20Convention%20Center%2C%20Pulamathole">Save the date</a>
+ <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Ajmal%20%26%20Suhana%20Jasmin%20Nikah&amp;dates=20261219T050000Z/20261219T080000Z&amp;location=Palm%20Convention%20Center%2C%20Pulamathole">Save the date</a>
 </section>
 
 <section class="card">
@@ -327,7 +327,7 @@ cv.onpointerdown = e => { down = true; cv.setPointerCapture(e.pointerId); rub(e)
 cv.onpointermove = rub; cv.onpointerup = cv.onpointercancel = () => down = false;
 $('#show').onclick = reveal;
 
-const when = Date.parse('2026-12-19T10:00:00+05:30'), last = [];
+const when = Date.parse('2026-12-19T10:30:00+05:30'), last = [];
 ['Days','Hours','Minutes','Seconds'].forEach(l => { const d = document.createElement('div'); d.append(document.createElement('b'), l); $('#count').append(d); });
 function tick() {
   let s = Math.max(0, Math.floor((when - Date.now())/1000));
